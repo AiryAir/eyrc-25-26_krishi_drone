@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+eyrc_venv/
+
+# ROS2
+install/
+log/
+build/
+*.db3
+*.bag
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Images and Media
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.txt
+*.log
+
+# Test and submission directories
+src/test_scripts/
+src/submissions/
+task_1b/
+
+# Backup files
+*_og.py
+*_og.cpp
+
+# C++
+*.o
+*.a
+*.out
+
